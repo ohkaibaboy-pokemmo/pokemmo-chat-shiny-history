@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAtUtc": "2026-12-12T13:24:26.4649622Z",
+  "exportedAtUtc": "2026-12-12T13:27:48.9781733Z",
   "catches": [
     {
       "viewerLogin": "zdaarkrai_",
@@ -69,7 +69,8 @@
       "subscriberMultiplier": 1.5,
       "roleMultiplier": 1.0,
       "charmMultiplier": 1.25,
-      "surgeMultiplier": 1.0
+      "surgeMultiplier": 1.0,
+      "messageText": "thats okay gonna brb anyway"
     },
     {
       "viewerLogin": "mmoduck",
