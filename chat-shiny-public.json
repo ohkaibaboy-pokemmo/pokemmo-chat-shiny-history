@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAtUtc": "2026-12-12T12:40:11.7882615Z",
+  "exportedAtUtc": "2026-12-12T12:51:51.6334493Z",
   "catches": [
     {
       "viewerLogin": "zdaarkrai_",
@@ -68,7 +68,8 @@
       "subscriberMultiplier": 1.5,
       "roleMultiplier": 1,
       "charmMultiplier": 1.25,
-      "surgeMultiplier": 1
+      "surgeMultiplier": 1,
+      "messageText": "its time"
     },
     {
       "viewerLogin": "mmoduck",
@@ -85,7 +86,8 @@
       "subscriberMultiplier": 1.5,
       "roleMultiplier": 1,
       "charmMultiplier": 1.25,
-      "surgeMultiplier": 1
+      "surgeMultiplier": 1,
+      "messageText": "w"
     },
     {
       "viewerLogin": "ohkaibaboy",
