@@ -14,10 +14,10 @@
       "encounters": 1,
       "baseOneIn": 2000,
       "shinyChance": 0.0005,
-      "subscriberMultiplier": 1,
-      "roleMultiplier": 1,
-      "charmMultiplier": 1,
-      "surgeMultiplier": 1
+      "subscriberMultiplier": 1.0,
+      "roleMultiplier": 1.0,
+      "charmMultiplier": 1.0,
+      "surgeMultiplier": 1.0
     },
     {
       "viewerLogin": "mmoduck",
@@ -32,9 +32,9 @@
       "baseOneIn": 2000,
       "shinyChance": 0.00075,
       "subscriberMultiplier": 1.5,
-      "roleMultiplier": 1,
-      "charmMultiplier": 1,
-      "surgeMultiplier": 1
+      "roleMultiplier": 1.0,
+      "charmMultiplier": 1.0,
+      "surgeMultiplier": 1.0
     },
     {
       "viewerLogin": "mmoduck",
@@ -49,9 +49,9 @@
       "baseOneIn": 2000,
       "shinyChance": 0.0009375,
       "subscriberMultiplier": 1.5,
-      "roleMultiplier": 1,
+      "roleMultiplier": 1.0,
       "charmMultiplier": 1.25,
-      "surgeMultiplier": 1
+      "surgeMultiplier": 1.0
     },
     {
       "viewerLogin": "mmoduck",
@@ -66,9 +66,9 @@
       "baseOneIn": 2000,
       "shinyChance": 0.0009375,
       "subscriberMultiplier": 1.5,
-      "roleMultiplier": 1,
+      "roleMultiplier": 1.0,
       "charmMultiplier": 1.25,
-      "surgeMultiplier": 1,
+      "surgeMultiplier": 1.0,
       "messageText": "its time"
     },
     {
@@ -82,11 +82,11 @@
       "huntEncounters": 182,
       "encounters": 5,
       "baseOneIn": 2000,
-      "shinyChance": 0.004678719173384582,
+      "shinyChance": 0.0046787191733845823,
       "subscriberMultiplier": 1.5,
-      "roleMultiplier": 1,
+      "roleMultiplier": 1.0,
       "charmMultiplier": 1.25,
-      "surgeMultiplier": 1,
+      "surgeMultiplier": 1.0,
       "messageText": "w"
     },
     {
@@ -101,10 +101,10 @@
       "encounters": 1,
       "baseOneIn": 2000,
       "shinyChance": 0.0015,
-      "subscriberMultiplier": 3,
-      "roleMultiplier": 1,
-      "charmMultiplier": 1,
-      "surgeMultiplier": 1
+      "subscriberMultiplier": 3.0,
+      "roleMultiplier": 1.0,
+      "charmMultiplier": 1.0,
+      "surgeMultiplier": 1.0
     }
   ]
 }
