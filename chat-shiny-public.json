@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAtUtc": "2026-12-12T13:30:37.8649144Z",
+  "exportedAtUtc": "2026-12-12T13:33:16.5321472Z",
   "catches": [
     {
       "viewerLogin": "zdaarkrai_",
@@ -35,7 +35,8 @@
       "subscriberMultiplier": 3.0,
       "roleMultiplier": 1.0,
       "charmMultiplier": 1.0,
-      "surgeMultiplier": 1.0
+      "surgeMultiplier": 1.0,
+      "messageText": "Shiny Diglett!!! https://www.twitch.tv/ohkaibaboy/clip/SpikyAdventurousPeppermintHeyGuys-JGxWN0HltPL5mRBw"
     },
     {
       "viewerLogin": "mmoduck",
