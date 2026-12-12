@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAtUtc": "2026-12-12T12:51:51.6334493Z",
+  "exportedAtUtc": "2026-12-12T13:24:26.4649622Z",
   "catches": [
     {
       "viewerLogin": "zdaarkrai_",
@@ -15,6 +15,24 @@
       "baseOneIn": 2000,
       "shinyChance": 0.0005,
       "subscriberMultiplier": 1.0,
+      "roleMultiplier": 1.0,
+      "charmMultiplier": 1.0,
+      "surgeMultiplier": 1.0,
+      "messageText": "and iam 43k dry xd"
+    },
+    {
+      "viewerLogin": "ohkaibaboy",
+      "viewerName": "OhKaibaBoy",
+      "pokemonId": 201,
+      "pokemon": "Unown",
+      "rarity": "Very Common",
+      "isSecret": false,
+      "caughtAtUnixSeconds": 1795888413,
+      "huntEncounters": 169,
+      "encounters": 1,
+      "baseOneIn": 2000,
+      "shinyChance": 0.0015,
+      "subscriberMultiplier": 3.0,
       "roleMultiplier": 1.0,
       "charmMultiplier": 1.0,
       "surgeMultiplier": 1.0
@@ -88,23 +106,6 @@
       "charmMultiplier": 1.25,
       "surgeMultiplier": 1.0,
       "messageText": "w"
-    },
-    {
-      "viewerLogin": "ohkaibaboy",
-      "viewerName": "OhKaibaBoy",
-      "pokemonId": 201,
-      "pokemon": "Unown",
-      "rarity": "Very Common",
-      "isSecret": false,
-      "caughtAtUnixSeconds": 1795888413,
-      "huntEncounters": 169,
-      "encounters": 1,
-      "baseOneIn": 2000,
-      "shinyChance": 0.0015,
-      "subscriberMultiplier": 3.0,
-      "roleMultiplier": 1.0,
-      "charmMultiplier": 1.0,
-      "surgeMultiplier": 1.0
     }
   ]
 }
