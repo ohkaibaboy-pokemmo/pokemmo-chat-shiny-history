@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "exportedAtUtc": "2026-12-12T13:33:16.5321472Z",
+  "exportedAtUtc": "2026-12-13T17:08:52.8826145Z",
   "catches": [
     {
       "viewerLogin": "zdaarkrai_",
@@ -109,6 +109,23 @@
       "charmMultiplier": 1.25,
       "surgeMultiplier": 1.0,
       "messageText": "w"
+    },
+    {
+      "viewerLogin": "missy_mittens",
+      "viewerName": "Missy_Mittens",
+      "pokemonId": 422,
+      "pokemon": "Shellos",
+      "rarity": "Very Common",
+      "isSecret": false,
+      "caughtAtUnixSeconds": 1797181732,
+      "huntEncounters": 117,
+      "encounters": 1,
+      "baseOneIn": 2000,
+      "shinyChance": 0.0005,
+      "subscriberMultiplier": 1.0,
+      "roleMultiplier": 1.0,
+      "charmMultiplier": 1.0,
+      "surgeMultiplier": 1.0
     }
   ]
 }
